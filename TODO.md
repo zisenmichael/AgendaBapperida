@@ -1,0 +1,5 @@
+- [x] Remove zoom CSS from index.blade.php and replace with proper responsive design
+- [x] Improve table responsiveness: make it scrollable on small screens
+- [x] Adjust column visibility and sizing for mobile
+- [x] Ensure text and elements scale properly on different screen sizes
+- [x] Check and improve other views (create.blade.php, edit.blade.php) if needed
